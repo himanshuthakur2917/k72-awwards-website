@@ -1,7 +1,8 @@
 import React from 'react'
-import Video from '../components/Home/Video'
+
 import TopText from '../components/Home/TopText'
 import BottomText from '../components/Home/BottomText'
+import Video from '@/components/Home/Video'
 
 const Home = () => {
   return (

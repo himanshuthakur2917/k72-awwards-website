@@ -1,0 +1,20 @@
+export const images = [
+        '/src/assets/images/CAMILLE_480X640_2-480x640.jpg',
+        '/src/assets/images/Carl_480x640-480x640.jpg',
+        '/src/assets/images/ChantalG_480x640-480x640.jpg',
+        '/src/assets/images/Claire_480x640-480x640.jpg',
+        '/src/assets/images/HugoJoseph_480x640-480x640.jpg',
+        '/src/assets/images/HugoJoseph_640X960-640x960.jpg',
+        '/src/assets/images/Isa_640X960-640x960.jpg',
+        '/src/assets/images/joel_480X640_3-480x640.jpg',
+        '/src/assets/images/Lawrence_480x640-480x640.jpg',
+        '/src/assets/images/MAXIME_480X640_2-480x640.jpg',
+        '/src/assets/images/MEGGIE_480X640_2-480x640.jpg',
+        '/src/assets/images/MEL_480X640-480x640.jpg',
+        '/src/assets/images/Michele_480X640-480x640.jpg',
+        '/src/assets/images/MyleneS_480x640-480x640.jpg',
+        '/src/assets/images/Olivier_480x640-480x640.jpg',
+        '/src/assets/images/PLP2_640x960-640x960.jpg',
+        '/src/assets/images/SebR_640X960-640x960.jpg',
+        '/src/assets/images/SophieA_480x640-480x640.jpg'
+    ]

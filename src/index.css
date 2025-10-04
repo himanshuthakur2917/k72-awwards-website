@@ -5,11 +5,29 @@
 
 @font-face {
     font-family: 'Lusa-500';
-    src: url(../../K72/public/fonts/Lausanne-500.woff2);
+    src: url(/fonts/Lausanne-500.woff2);
 }
+
 @font-face {
     font-family: 'Lusa-300';
-    src: url(../../K72/public/fonts/Lausanne-300.woff2);
+    src: url(/fonts/Lausanne-300.woff2);
+}
+
+/* global.css */
+@utility no-scrollbar{
+    &::-webkit-scrollbar {
+        display: none;
+    }
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+@utility grid-agence{
+    display: grid;
+    grid-template-areas: 
+        "a b c"
+        "d e f";
+    gap: 1rem;
 }
 
 @theme inline {
@@ -120,10 +138,11 @@
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
+    * {
+        @apply border-border outline-ring/50;
     }
-  body {
-    @apply bg-background text-foreground;
+
+    body {
+        @apply bg-background text-foreground;
     }
 }
